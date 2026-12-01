@@ -1,3 +1,9 @@
 # Downloaded source and resumable build/cache material remain local.
+# The benchmark is released, except the two human-review files over GitHub's 100 MB file limit
+# (paper_evidence.jsonl, review.html); scripts/build_benchmark.py regenerates them.
 *
 !.gitignore
+!benchmark/
+!benchmark/**
+benchmark/human_review/paper_evidence.jsonl
+benchmark/human_review/review.html

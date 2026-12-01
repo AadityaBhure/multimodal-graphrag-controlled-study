@@ -44,3 +44,5 @@ showcase/Dockerfile text eol=lf
 # Showcase bundle inputs hashed by raw bytes
 documentation/results/overall_ranking.json text eol=lf
 documentation/rq1_repair/analysis_local.json text eol=lf
+# Released benchmark files (raw-byte SHA-256 in data/MMG_STARK_MAG/benchmark/benchmark_manifest.json); all are LF
+data/MMG_STARK_MAG/benchmark/** text eol=lf

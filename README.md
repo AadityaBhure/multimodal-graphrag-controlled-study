@@ -8,6 +8,19 @@ Both modes share normalized 384-dimensional `all-MiniLM-L6-v2` embeddings and
 one Groq model at temperature 0. This is a metadata graph-aware baseline, not
 Microsoft GraphRAG or an implementation of the research methods in the corpus.
 
+## Data release and licences
+
+This repository also holds the data of the controlled multi-modal GraphRAG study (described in a Data in Brief data
+article): the generated and official questions in `data/MMG_STARK_MAG/benchmark/`, one folder per study in
+`documentation/` (`rq1_repair/`, `rq2_repair/`, `phase9/`, `rq4/`) with execution plans, stored model requests and
+responses, run records and analysis files, and the checksummed bundle in `showcase/bundle/`
+(`python scripts/build_showcase_bundle.py --check` verifies it). The built text, graph and structured views (about
+9 GB) and the two largest human-review files are not stored; the build scripts regenerate them from the pinned
+STaRK-MAG release. Code: MIT (`LICENSE`). Data: CC BY 4.0 (`LICENSE-DATA.md`).
+
+The twelve research PDFs used by the original demonstration below are third-party publications and are not
+redistributed; place them in `data/papers/` (file names as in `data/metadata.json`) to rebuild the demonstration.
+
 ## Setup
 
 Use standard Windows CPython 3.11 or 3.12 from the project root. Avoid MSYS2
