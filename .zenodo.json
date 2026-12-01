@@ -1,0 +1,27 @@
+{
+  "title": "Code, verified questions and replay-verified run records for a controlled multi-modal GraphRAG evaluation",
+  "upload_type": "dataset",
+  "version": "1.0.0",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "description": "<p>Repository archive for a controlled evaluation of graph-based retrieval-augmented generation over three isolated views (text, knowledge graph, structured attributes) of the STaRK-MAG scholarly corpus.</p><p>Contents: the question benchmark with gold answer sets, construction records and audits (data/MMG_STARK_MAG/benchmark/); one folder per experiment (documentation/rq1_repair/, rq2_repair/, phase9/, rq4/) with frozen execution plans, stored language-model requests and responses, per-question run records and analysis files; a checksummed results bundle with an interactive replay application (showcase/); and the Python code that builds the views and the benchmark and runs and analyses the experiments. The built views (about 9 GB) are regenerated from the pinned STaRK-MAG release by the included scripts.</p><p>Code is licensed under MIT (LICENSE) and data under CC BY 4.0 (LICENSE-DATA.md). The data are derived from STaRK-MAG (CC BY 4.0).</p>",
+  "creators": [
+    {"name": "Bhure, Aaditya", "affiliation": "Symbiosis Institute of Technology, Nagpur Campus, Symbiosis International (Deemed University)"},
+    {"name": "Kale, Srushti", "affiliation": "Symbiosis Institute of Technology, Nagpur Campus, Symbiosis International (Deemed University)"},
+    {"name": "Gulhane, Gauri", "affiliation": "Symbiosis Institute of Technology, Nagpur Campus, Symbiosis International (Deemed University)"},
+    {"name": "Dewangan, Bhupesh Kumar", "affiliation": "Symbiosis Institute of Technology, Nagpur Campus, Symbiosis International (Deemed University)"}
+  ],
+  "keywords": [
+    "retrieval-augmented generation",
+    "GraphRAG",
+    "knowledge graphs",
+    "heterogeneous data fusion",
+    "benchmark",
+    "reproducibility",
+    "large language models",
+    "STaRK-MAG"
+  ],
+  "related_identifiers": [
+    {"identifier": "https://huggingface.co/datasets/snap-stanford/stark", "relation": "isDerivedFrom", "scheme": "url"}
+  ]
+}
